@@ -1,0 +1,388 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Parsodkar Event Management - Premium Decoration & Catering Services for Weddings, Corporate Offices and Celebrations." />
+
+    <title>Parsodkar Event Management | Decoration & Catering</title>
+
+    <!-- FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- THREE JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  </head>
+
+  <body>
+    <!-- PRELOADER -->
+    <div id="preloader">
+      <div class="loader-wrap">
+        <div class="loader-logo">
+          <span class="loader-icon">✦</span>
+          <span class="loader-text">Parsodkar <span class="gold">Event Management</span></span>
+        </div>
+        <div class="loader-bar">
+          <div class="loader-fill"></div>
+        </div>
+        <p class="loader-sub">Loading Premium Indian Vibes...</p>
+      </div>
+    </div>
+
+    <!-- SCROLL PROGRESS -->
+    <div id="scrollProgress"></div>
+
+    <!-- 3D BACKGROUND -->
+    <canvas id="bgCanvas"></canvas>
+
+    <!-- NAVBAR -->
+    <nav id="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <span class="logo-icon">✦</span>
+          <span class="logo-text">Parsodkar <span class="gold">Event Management</span></span>
+        </div>
+
+        <div class="nav-links" id="navLinks">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-content reveal">
+        <p class="hero-tagline">◆ Premium Indian Decoration & Catering</p>
+
+        <h1 class="hero-title">
+          Parsodkar <span class="gold-gradient">Event</span><br />
+          Management
+        </h1>
+
+        <p class="hero-subtitle">
+          Luxury Decoration & Premium Catering Services for Weddings, Receptions, Haldi, Mehendi & Corporate Offices.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary">Book Now</a>
+          <a href="#services" class="btn btn-outline">Explore Services</a>
+        </div>
+
+        <div class="hero-badges">
+          <div class="hero-badge glass">🌸 Decoration</div>
+          <div class="hero-badge glass">🍽️ Catering</div>
+          <div class="hero-badge glass">🏢 Corporate Events</div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-hint">
+        <div class="scroll-arrow"></div>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-label">✦ About Us</p>
+          <h2 class="section-title">
+            Premium <span class="gold">Indian</span><br />
+            Decoration & Catering
+          </h2>
+          <p class="section-desc">
+            Parsodkar Event Management provides luxury event decoration and premium catering services.
+            We handle weddings, haldi, mehendi, receptions and corporate office events with perfection.
+          </p>
+        </div>
+
+        <div class="counters reveal">
+          <div class="counter-card glass">
+            <div class="counter-num" data-target="500">0</div>
+            <div class="counter-label">Events Completed</div>
+          </div>
+
+          <div class="counter-card glass">
+            <div class="counter-num" data-target="12">0</div>
+            <div class="counter-label">Years Experience</div>
+          </div>
+
+          <div class="counter-card glass">
+            <div class="counter-num" data-target="98">0</div>
+            <div class="counter-label">% Satisfaction</div>
+          </div>
+
+          <div class="counter-card glass">
+            <div class="counter-num" data-target="50">0</div>
+            <div class="counter-label">Expert Team</div>
+          </div>
+        </div>
+
+        <div class="about-highlight glass reveal">
+          <h3>✨ Our Speciality</h3>
+          <p>
+            Stage Decoration • Mandap Setup • Floral Décor • Lighting • Catering • Corporate Event Setup
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="services section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-label">✦ Services</p>
+          <h2 class="section-title">
+            Our <span class="gold">Premium</span><br />
+            Services
+          </h2>
+          <p class="section-desc">
+            We provide complete decoration & catering services for all types of events including corporate offices.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card glass reveal">
+            <div class="service-icon">💍</div>
+            <h3>Wedding Decoration</h3>
+            <p>Mandap setup, floral decoration, stage décor, entry gate and luxury lighting for weddings.</p>
+            <div class="card-hover-line"></div>
+          </div>
+
+          <div class="service-card glass reveal">
+            <div class="service-icon">🌸</div>
+            <h3>Haldi & Mehendi Decoration</h3>
+            <p>Traditional colorful decoration, flower stage, seating and premium photography-ready setup.</p>
+            <div class="card-hover-line"></div>
+          </div>
+
+          <div class="service-card glass reveal">
+            <div class="service-icon">🎤</div>
+            <h3>Reception Stage Setup</h3>
+            <p>Luxury stage setup, LED lights, spotlight system, sitting arrangement and entry decoration.</p>
+            <div class="card-hover-line"></div>
+          </div>
+
+          <div class="service-card glass reveal">
+            <div class="service-icon">🍽️</div>
+            <h3>Premium Catering</h3>
+            <p>Delicious catering service with full buffet setup, veg & non-veg menu, sweets and snacks.</p>
+            <div class="card-hover-line"></div>
+          </div>
+
+          <div class="service-card glass reveal">
+            <div class="service-icon">🥘</div>
+            <h3>Veg Special Catering</h3>
+            <p>Pure veg premium catering including paneer dishes, special sweets and full traditional meals.</p>
+            <div class="card-hover-line"></div>
+          </div>
+
+          <div class="service-card glass reveal">
+            <div class="service-icon">🏢</div>
+            <h3>Corporate Office Decoration</h3>
+            <p>Office decoration, inauguration setup, balloon decoration, stage setup and lighting for corporate events.</p>
+            <div class="card-hover-line"></div>
+          </div>
+
+          <div class="service-card glass reveal">
+            <div class="service-icon">☕</div>
+            <h3>Corporate Catering</h3>
+            <p>Professional catering for office meetings, seminars, conferences and corporate celebrations.</p>
+            <div class="card-hover-line"></div>
+          </div>
+
+          <div class="service-card glass reveal">
+            <div class="service-icon">🎪</div>
+            <h3>Complete Event Setup</h3>
+            <p>Decoration + catering combo for weddings, receptions and corporate events with premium management.</p>
+            <div class="card-hover-line"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="testimonials section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-label">✦ Testimonials</p>
+          <h2 class="section-title">
+            Client <span class="gold">Reviews</span>
+          </h2>
+        </div>
+
+        <div class="testimonial-slider reveal">
+          <div class="testimonial-track" id="testimonialTrack">
+            <div class="testimonial-slide glass">
+              <div class="stars">★★★★★</div>
+              <p class="testimonial-text">
+                "Decoration and catering both were top class. Royal wedding setup was amazing!"
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">R</div>
+                <div>
+                  <div class="author-name">Rahul & Priya</div>
+                  <div class="author-role">Wedding Clients</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-slide glass">
+              <div class="stars">★★★★★</div>
+              <p class="testimonial-text">
+                "Corporate office event was perfectly decorated. Catering was delicious and professional."
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">A</div>
+                <div>
+                  <div class="author-name">Amit Sharma</div>
+                  <div class="author-role">Corporate Client</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-slide glass">
+              <div class="stars">★★★★★</div>
+              <p class="testimonial-text">
+                "Paneer catering was the best! Guests loved the food and decoration theme."
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar">S</div>
+                <div>
+                  <div class="author-name">Sneha Patil</div>
+                  <div class="author-role">Reception Client</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-controls">
+            <button class="testimonial-btn" id="tPrev">&#8592;</button>
+            <div class="testimonial-dots" id="tDots"></div>
+            <button class="testimonial-btn" id="tNext">&#8594;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-label">✦ Contact</p>
+          <h2 class="section-title">
+            Book Your <span class="gold">Service</span><br />
+            Now
+          </h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-item glass">
+              <div class="contact-icon">📞</div>
+              <div>
+                <h4>Call Us</h4>
+                <p>9850812215</p>
+              </div>
+            </div>
+
+            <div class="contact-item glass">
+              <div class="contact-icon">🌐</div>
+              <div>
+                <h4>Booking Website</h4>
+                <p>
+                  <a class="booking-link" href="https://parsodkar-bookings.netlify.app" target="_blank">
+                    parsodkar-bookings.netlify.app
+                  </a>
+                </p>
+              </div>
+            </div>
+
+            <a
+              class="btn btn-whatsapp"
+              target="_blank"
+              href="https://wa.me/919850812215?text=Hello%20Parsodkar%20Event%20Management%2C%20I%20want%20Decoration%20and%20Catering%20service."
+            >
+              💬 Chat on WhatsApp
+            </a>
+          </div>
+
+          <div class="contact-form-wrap reveal">
+            <form class="contact-form glass" id="contactForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label>Your Name</label>
+                  <input type="text" placeholder="Enter your full name" required />
+                </div>
+
+                <div class="form-group">
+                  <label>Phone Number</label>
+                  <input type="tel" placeholder="9850812215" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label>Service Type</label>
+                <select required>
+                  <option value="">Select service</option>
+                  <option>Decoration</option>
+                  <option>Catering</option>
+                  <option>Decoration + Catering</option>
+                  <option>Corporate Decoration</option>
+                  <option>Corporate Catering</option>
+                  <option>Corporate Decoration + Catering</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label>Event Date</label>
+                <input type="date" />
+              </div>
+
+              <div class="form-group">
+                <label>Message</label>
+                <textarea placeholder="Tell us your event details..." rows="4"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">Send Enquiry ✦</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-bottom">
+          <p>&copy; 2024 Parsodkar Event Management. All rights reserved.</p>
+          <p>Decoration ✦ Catering ✦ Corporate</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- BACK TO TOP -->
+    <button id="backToTop" class="back-to-top">&#8679;</button>
+
+    <!-- TOAST -->
+    <div id="toast" class="toast"><span>&#10003;</span> Message sent successfully!</div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
